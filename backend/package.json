@@ -27,7 +27,7 @@
     "import-meta-resolve": "^4.1.0",
     "joi": "^18.3.2",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.2",
     "validator": "^13.15.22",
     "winston": "^3.17.0"
   },
